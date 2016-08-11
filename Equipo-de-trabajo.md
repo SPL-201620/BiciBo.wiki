@@ -2,7 +2,7 @@
 <table width="100%" border="1">
 <tbody>
 <tr>
-<td width="25%" rowspan="3">imagenes</td>
+<td width="25%" rowspan="3">Imagen</td>
 <td width="75%"><strong>Abimelec Cuesta Perea</strong></td>
 </tr>
 <tr>
@@ -32,7 +32,7 @@
 <table width="100%" border="1">
 <tbody>
 <tr>
-<td width="25%" rowspan="3">imagenes</td>
+<td width="25%" rowspan="3">imagen</td>
 <td width="75%"><strong>Wilson Guarin</strong></td>
 </tr>
 <tr>
