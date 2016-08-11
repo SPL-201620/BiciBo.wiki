@@ -1,0 +1,30 @@
+# Equipo de trabajo:
+<table width="100%" border="1">
+<tbody>
+<tr>
+<td width="25%" rowspan="3">imagenes</td>
+<td width="75%">**Abimelec Cuesta Perea**</td>
+</tr>
+<tr>
+<td colspan="2">acuestap</td>
+</tr>
+<tr>
+<td colspan="2">Ingeniero de sistemas con experiencia en el desarrollo de aplicaciones para la web bajo arquitecturas de n-capas y orientadas a servicios con conocimientos en bases de datos, lenguajes de backend (.Net) y frontend, manejo de lenguajes de modelado como UML y metodologías de desarrollo ágil como SCRUM con un interés orientado hacia el área de arquitecturas, desarrollo y gestión de proyectos de software y en constante disposición de aprender nuevos lenguajes y entornos de desarrollo.</td>
+</tr>
+<tr>
+<td colspan="2">Líder del grupo</td>
+</tr>
+<tr>
+<td colspan="2">
+**Responsabilidades**:
+<br />
+1. Ser facilitador efectivo en las reuniones de grupo del proyecto. 
+<br />
+2. Liderar la planeación y ejecución para asegurar cumplimiento de objetivos y alineación del proyecto. 
+<br />
+3. Gestionar roadmap de implementación dentro del cronograma establecido
+
+</td>
+</tr>
+</tbody>
+</table>
