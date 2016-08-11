@@ -3,10 +3,10 @@
 <tbody>
 <tr>
 <td width="25%" rowspan="3">imagenes</td>
-<td width="75%">**Abimelec Cuesta Perea**</td>
+<td width="75%"><strong>Abimelec Cuesta Perea</strong></td>
 </tr>
 <tr>
-<td colspan="2">acuestap</td>
+<td colspan="2"><a href="https://github.com/acuestap">acuestap</a></td>
 </tr>
 <tr>
 <td colspan="2">Ingeniero de sistemas con experiencia en el desarrollo de aplicaciones para la web bajo arquitecturas de n-capas y orientadas a servicios con conocimientos en bases de datos, lenguajes de backend (.Net) y frontend, manejo de lenguajes de modelado como UML y metodologías de desarrollo ágil como SCRUM con un interés orientado hacia el área de arquitecturas, desarrollo y gestión de proyectos de software y en constante disposición de aprender nuevos lenguajes y entornos de desarrollo.</td>
@@ -16,7 +16,7 @@
 </tr>
 <tr>
 <td colspan="2">
-**Responsabilidades**:
+<strong>Responsabilidades</strong>:
 <br />
 1. Ser facilitador efectivo en las reuniones de grupo del proyecto. 
 <br />
