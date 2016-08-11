@@ -39,7 +39,7 @@
 <td colspan="2"><a href="https://github.com/Juniorfigti5">Juniorfigti5</a></td>
 </tr>
 <tr>
-<td colspan="2">ngeniero de sistemas y computación e ingeniero industrial de la Universidad de los andes. Líder de desarrollo de software en mareigua con experiencia principalmente  en Java, .net, sql</td>
+<td colspan="2">Ingeniero de sistemas y computación e ingeniero industrial de la Universidad de los andes. Líder de desarrollo de software en mareigua con experiencia principalmente  en Java, .net, sql</td>
 </tr>
 <tr>
 <td colspan="2">Líder de desarrollos de activos</td>
