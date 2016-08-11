@@ -28,3 +28,37 @@
 </tr>
 </tbody>
 </table>
+
+<table width="100%" border="1">
+<tbody>
+<tr>
+<td width="25%" rowspan="3">imagenes</td>
+<td width="75%"><strong>Wilson Guarin</strong></td>
+</tr>
+<tr>
+<td colspan="2"><a href="https://github.com/Juniorfigti5">Juniorfigti5</a></td>
+</tr>
+<tr>
+<td colspan="2">ngeniero de sistemas y computación e ingeniero industrial de la Universidad de los andes. Líder de desarrollo de software en mareigua con experiencia principalmente  en Java, .net, sql</td>
+</tr>
+<tr>
+<td colspan="2">Líder de desarrollos de activos</td>
+</tr>
+<tr>
+<td colspan="2">
+<strong>Responsabilidades</strong>:
+<br />
+1. Lidera las actividades del proceso de definición, configuración y derivación de un producto.
+<br />
+2. Supervisa la correcta re utilización de artefactos de la línea.
+<br />
+3. Identifica problemas en la reutilización de artefactos.
+<br />
+4. Apoya al equipo con dudas técnicas y funcionales sobre la reutilización de artefactos.
+<br />
+5. Retroalimenta en la modificación o creación de activos.
+
+</td>
+</tr>
+</tbody>
+</table>
