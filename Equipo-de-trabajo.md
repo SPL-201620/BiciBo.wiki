@@ -9,7 +9,7 @@
 <td colspan="2"><a href="https://github.com/acuestap">acuestap</a></td>
 </tr>
 <tr>
-<td colspan="2">Ingeniero de sistemas con experiencia en el desarrollo de aplicaciones para la web bajo arquitecturas de n-capas y orientadas a servicios con conocimientos en bases de datos, lenguajes de backend (.Net) y frontend, manejo de lenguajes de modelado como UML y metodologías de desarrollo ágil como SCRUM con un interés orientado hacia el área de arquitecturas, desarrollo y gestión de proyectos de software y en constante disposición de aprender nuevos lenguajes y entornos de desarrollo.</td>
+<td colspan="2">Ingeniero de sistemas egresado de la universidad EAFIT con experiencia en el desarrollo de aplicaciones para la web bajo arquitecturas de n-capas y orientadas a servicios con conocimientos en bases de datos (SQL, My SQL, Postgres), lenguajes de backend (.Net, java, python) y frontend (Html5, javascript, AngularJS), manejo de lenguajes de modelado como UML y metodologías de desarrollo ágil como SCRUM con un interés orientado hacia el área de arquitecturas, desarrollo y gestión de proyectos de software y en constante disposición de aprender nuevos lenguajes y entornos de desarrollo.</td>
 </tr>
 <tr>
 <td colspan="2">Líder del grupo</td>
