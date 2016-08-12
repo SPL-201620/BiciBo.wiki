@@ -12,18 +12,31 @@
 <td colspan="2">Ingeniero de sistemas egresado de la universidad EAFIT con experiencia en el desarrollo de aplicaciones para la web bajo arquitecturas de n-capas y orientadas a servicios con conocimientos en bases de datos (SQL, My SQL, Postgres), lenguajes de backend (.Net, java, python) y frontend (Html5, javascript, AngularJS), manejo de lenguajes de modelado como UML y metodologías de desarrollo ágil como SCRUM con un interés orientado hacia el área de arquitecturas, desarrollo y gestión de proyectos de software y en constante disposición de aprender nuevos lenguajes y entornos de desarrollo.</td>
 </tr>
 <tr>
-<td colspan="2">Líder del grupo</td>
+<td colspan="2">Líder del grupo y de la administración de la configuración</td>
 </tr>
 <tr>
 <td colspan="2">
 <strong>Responsabilidades</strong>:
 <br />
-1. Ser facilitador efectivo en las reuniones de grupo del proyecto. 
+1. Asegurar que todos tienen una visión clara de los objetivos del proyecto y la participación de cada uno en las distintas actividades.  
 <br />
-2. Liderar la planeación y ejecución para asegurar cumplimiento de objetivos y alineación del proyecto. 
+2. Construir y mantener la efectividad del equipo. 
 <br />
-3. Gestionar roadmap de implementación dentro del cronograma establecido
-
+3. Motivar a los miembros del equipo para que trabajen de manera entusiasta y dedicada en el proyecto. 
+<br />
+4. Resolver los conflictos del proyecto. 
+<br />
+5. Mantener informado al instructor sobre el progreso del proyecto.
+<br />
+6. Ser un facilitador efectivo en las reuniones del grupo del proyecto.
+<br />
+7. Liderar la planeación y el seguimiento del proyecto.
+<br />
+8. Velar por que el grupo tenga las herramientas y los métodos adecuados para realizar su trabajo.
+<br />
+9. Velar por que ningún cambio no autorizado sea realizado sobre productos "congelados".
+<br />
+10. Liderar que los riesgos y los problemas sean registrados en la página del grupo y que se les haga seguimiento.
 </td>
 </tr>
 </tbody>
@@ -42,21 +55,27 @@
 <td colspan="2">Ingeniero de sistemas y computación e ingeniero industrial de la Universidad de los andes. Líder de desarrollo de software en mareigua con experiencia principalmente  en Java, .net, sql</td>
 </tr>
 <tr>
-<td colspan="2">Líder de desarrollos de activos</td>
+<td colspan="2">Líder de desarrollos de activos y de productos</td>
 </tr>
 <tr>
 <td colspan="2">
 <strong>Responsabilidades</strong>:
 <br />
-1. Lidera las actividades del proceso de definición, configuración y derivación de un producto.
+1. Lidera la construcción (diseño e implementación) de los artefactos de la línea en la ingeniería del dominio.
 <br />
-2. Supervisa la correcta re utilización de artefactos de la línea.
+2. Velar por la calidad de los activos de la línea.
 <br />
-3. Identifica problemas en la reutilización de artefactos.
+3. Definir los esquemas de pruebas de los activos individuales.
 <br />
-4. Apoya al equipo con dudas técnicas y funcionales sobre la reutilización de artefactos.
+4. Utilizar las habilidades y capacidades de los integrantes del grupo en la participación de estas actividades.
 <br />
-5. Retroalimenta en la modificación o creación de activos.
+5. Lidera las actividades del proceso de definición, configuración y derivación de un producto.
+<br />
+6. Velar por la máxima reutilización de artefactos de la línea.
+<br />
+7. Identificar problemas con la reutilización de los artefactos.
+<br />
+8. Dar retroalimentación sobre modificaciones y/o creación de nuevos activos.
 </td>
 </tr>
 </tbody>
@@ -81,11 +100,17 @@
 <td colspan="2">
 <strong>Responsabilidades</strong>:
 <br />
-1. Producir una arquitectura de la línea de calidad superior que corresponda con el alcance definido y que tenga en cuenta no solo los requerimientos funcionales sino los atributos de calidad del producto.
+1. Liderar y guiar al grupo en la definición, diseño, desarrollo de la arquitectura de la línea de producto.
 <br />
-2. Usar totalmente las capacidades y habilidades de los miembros del grupo.
+2. Liderar la verificación y validación de los requerimientos de variabilidad de la línea contra la arquitectura.
 <br />
-3. Definir el o los esquemas de realización de la variabilidad apropiados para cada activo de la línea.
+3. Guiar y facilitar la construcción de las vistas estructurales de la arquitectura y su relación con el modelo de variabilidad.
+<br />
+4. Producir una arquitectura de la línea de calidad superior que corresponda con el alcance definido y que tenga en cuenta no solo los requerimientos funcionales sino los atributos de calidad del producto.
+<br />
+5. Usar totalmente las capacidades y habilidades de los miembros del grupo.
+<br />
+6. Definir el o los esquemas de realización de la variabilidad apropiados para cada activo de la línea.
 </td>
 </tr>
 </tbody>
