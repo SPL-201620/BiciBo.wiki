@@ -1,8 +1,8 @@
 Scrum
 <br />
-Product Owner - Wilson Guarin
-<br />
 Scrum Master - Abimelec Cuesta
 <br />
-Equipo - José Santiago Ardila
+Development Team - Wilson Guarin
+<br />
+Development Team - José Santiago Ardila
 <br />
