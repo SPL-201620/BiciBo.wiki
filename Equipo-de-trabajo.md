@@ -2,7 +2,8 @@
 <table width="100%" border="1">
 <tbody>
 <tr>
-<td width="25%" rowspan="3"><img src="https://drive.google.com/open?id=0BxGbR7aLQzeeTkRlRnpTekYwVEk" alt data-canonical-src="https://drive.google.com/file/d/0BxGbR7aLQzeeTkRlRnpTekYwVEk/view?usp=sharing" /> </td>
+<td width="25%" rowspan="3">
+<img src="http://i393.photobucket.com/albums/pp17/acuestap/U_Andes_Fabricas/Foto_Abimelec_zpspb0uhnlm.jpg" /> </td>
 <td width="75%"><strong>Abimelec Cuesta Perea</strong></td>
 </tr>
 <tr>
@@ -45,7 +46,7 @@
 <table width="100%" border="1">
 <tbody>
 <tr>
-<td width="25%" rowspan="3">imagen</td>
+<td width="25%" rowspan="3"><img src="http://i393.photobucket.com/albums/pp17/acuestap/U_Andes_Fabricas/Foto_Wilson_zpseok9zvyi.jpeg" /></td>
 <td width="75%"><strong>Wilson Guarin Nava</strong></td>
 </tr>
 <tr>
