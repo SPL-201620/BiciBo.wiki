@@ -1,5 +1,7 @@
 Scrum
 <br />
+Product Owner - Carlos Parra
+<br />
 Scrum Master - Abimelec Cuesta
 <br />
 Development Team - Wilson Guarin
