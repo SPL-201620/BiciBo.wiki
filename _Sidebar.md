@@ -11,4 +11,6 @@
 <br />
 [6. Presentación del Proyecto](https://github.com/SPL-201620/BiciBo/wiki/PresentacionProyecto)
 <br />
+[7. Entregables](https://github.com/SPL-201620/BiciBo/wiki/Entregables)
+<br />
 
