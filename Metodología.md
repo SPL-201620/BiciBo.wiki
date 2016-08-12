@@ -1,6 +1,6 @@
 **Metodología**
 <br />
-El proyecto lo desarrollaremos bajo la metodología SCRUM donde cada sprint tendrá una duración de 2 semanas.
+El proyecto lo desarrollaremos bajo la metodología SCRUM donde cada sprint tendrá una duración de 3 semanas.
 <br /><br />
 Los roles para trabajar la metodología serán:
 <br />
@@ -37,27 +37,22 @@ Los roles para trabajar la metodología serán:
 <tr>
 <td>Sprint 1</td>
 <td>Desarrollo</td>
-<td>4,5</td>
+<td>4,5,6</td>
 </tr>
 <tr>
 <td>Sprint 2</td>
 <td>Desarrollo</td>
-<td>6,7</td>
+<td>7,8,9</td>
 </tr>
 <tr>
 <td>Sprint 3</td>
 <td>Desarrollo</td>
-<td>8,9</td>
+<td>10,11,12</td>
 </tr>
 <tr>
 <td>Sprint 4</td>
 <td>Desarrollo</td>
-<td>10,11</td>
-</tr>
-<tr>
-<td>Sprint 5</td>
-<td>Desarrollo</td>
-<td>12,13</td>
+<td>13,14,15</td>
 </tr>
 </tbody>
 <table>
