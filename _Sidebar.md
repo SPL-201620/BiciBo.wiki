@@ -5,7 +5,7 @@
 <br />
 [3. Familia de productos](https://github.com/SPL-201620/BiciBo/wiki/FamiliaProductos)
 <br />
-[4. Metodología y Calendario](https://github.com/SPL-201620/BiciBo/wiki/Metodologia)
+[4. Metodología y Calendario](https://github.com/SPL-201620/BiciBo/wiki/Metodología)
 <br />
 [5. Presentación del Proyecto](https://github.com/SPL-201620/BiciBo/wiki/PresentacionProyecto)
 <br />
