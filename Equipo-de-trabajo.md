@@ -28,12 +28,12 @@
 </tr>
 </tbody>
 </table>
-
+<br />
 <table width="100%" border="1">
 <tbody>
 <tr>
 <td width="25%" rowspan="3">imagen</td>
-<td width="75%"><strong>Wilson Guarin</strong></td>
+<td width="75%"><strong>Wilson Guarin Nava</strong></td>
 </tr>
 <tr>
 <td colspan="2"><a href="https://github.com/Juniorfigti5">Juniorfigti5</a></td>
@@ -57,7 +57,35 @@
 4. Apoya al equipo con dudas técnicas y funcionales sobre la reutilización de artefactos.
 <br />
 5. Retroalimenta en la modificación o creación de activos.
-
+</td>
+</tr>
+</tbody>
+</table>
+<br />
+<table width="100%" border="1">
+<tbody>
+<tr>
+<td width="25%" rowspan="3">imagen</td>
+<td width="75%"><strong>Jose Santiago Ardila Acua</strong></td>
+</tr>
+<tr>
+<td colspan="2"><a href="https://github.com/carklo">carklo</a></td>
+</tr>
+<tr>
+<td colspan="2"></td>
+</tr>
+<tr>
+<td colspan="2">Líder de Arquitectura</td>
+</tr>
+<tr>
+<td colspan="2">
+<strong>Responsabilidades</strong>:
+<br />
+1. Producir una arquitectura de la línea de calidad superior que corresponda con el alcance definido y que tenga en cuenta no solo los requerimientos funcionales sino los atributos de calidad del producto.
+<br />
+2. Usar totalmente las capacidades y habilidades de los miembros del grupo.
+<br />
+3. Definir el o los esquemas de realización de la variabilidad apropiados para cada activo de la línea.
 </td>
 </tr>
 </tbody>
