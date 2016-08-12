@@ -46,7 +46,8 @@
 <table width="100%" border="1">
 <tbody>
 <tr>
-<td width="25%" rowspan="3"><img src="http://i393.photobucket.com/albums/pp17/acuestap/U_Andes_Fabricas/Foto_Wilson_zpseok9zvyi.jpeg" /></td>
+<td width="25%" rowspan="3"><img src="http://i393.photobucket.com/albums/pp17/acuestap/U_Andes_Fabricas/Foto_Wilson_zps62tyjxxv.jpg" />
+</td>
 <td width="75%"><strong>Wilson Guarin Nava</strong></td>
 </tr>
 <tr>
