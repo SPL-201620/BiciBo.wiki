@@ -30,7 +30,7 @@ Los roles para trabajar la metodología serán:
 <td>1,2</td>
 </tr>
 <tr>
-<td>Diseño de arquitectura</td>
+<td>Diseño de Arquitectura</td>
 <td>Inception</td>
 <td>3</td>
 </tr>
