@@ -2,7 +2,7 @@
 <table width="100%" border="1">
 <tbody>
 <tr>
-<td width="25%" rowspan="3">Imagen</td>
+<td width="25%" rowspan="3"><img src="https://drive.google.com/open?id=0BxGbR7aLQzeeTkRlRnpTekYwVEk" alt data-canonical-src="https://drive.google.com/file/d/0BxGbR7aLQzeeTkRlRnpTekYwVEk/view?usp=sharing" /> </td>
 <td width="75%"><strong>Abimelec Cuesta Perea</strong></td>
 </tr>
 <tr>
