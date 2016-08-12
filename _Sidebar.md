@@ -3,7 +3,9 @@
 <br />
 [2. Equipo de trabajo](https://github.com/SPL-201620/BiciBo/wiki/Equipo-de-trabajo)
 <br />
-[3. Metodología](https://github.com/SPL-201620/BiciBo/wiki/Metodologia)
+[3. Familia de productos](https://github.com/SPL-201620/BiciBo/wiki/FamiliaProductos)
 <br />
-[4. Calendario de actividades](https://github.com/SPL-201620/BiciBo/wiki/Calendario)
+[4. Metodología](https://github.com/SPL-201620/BiciBo/wiki/Metodologia)
+<br />
+[5. Calendario de actividades](https://github.com/SPL-201620/BiciBo/wiki/Calendario)
 <br />
