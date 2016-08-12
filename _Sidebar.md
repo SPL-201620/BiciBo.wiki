@@ -9,3 +9,6 @@
 <br />
 [5. Calendario de actividades](https://github.com/SPL-201620/BiciBo/wiki/Calendario)
 <br />
+[6. Presentación del Proyecto](https://github.com/SPL-201620/BiciBo/wiki/PresentacionProyecto)
+<br />
+
