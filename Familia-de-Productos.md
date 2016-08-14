@@ -1,5 +1,5 @@
 <br />
-<strong>                     Propuesta 1: Armador de paseos</strong>
+**Propuesta 1: Armador de paseos**
 <br />
 * Los usuarios deben poder ingresar las horas que tienen disponibles para dar paseos en bicicleta y la aplicación le recomendará grupos según sus intereses, rutas para ek tiempo disponible y cercanas al lugar donde se encuentran las personas.
 <br />
