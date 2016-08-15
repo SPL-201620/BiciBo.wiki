@@ -93,7 +93,7 @@
 <td colspan="2"><a href="https://github.com/carklo">carklo</a></td>
 </tr>
 <tr>
-<td colspan="2"></td>
+<td colspan="2">Ingeniero de Sistemas y Computación de la Universidad de los Andes, actualmente estudiante de primer semestre de la Maestría en Ingeniería de Software en la Universidad de los Andes, con experiencia en construcción y desarrollo de software con manejo de datos de cierta complejidad en diversos proyectos independientes y académicos, modelado y optimización aplicado a la resolución de problemas de diferentes áreas del conocimiento – especialmente en el área de redes y comunicaciones y sistemas de transito –, diseño de redes de datos en topologías LAN y WAN y análisis de infraestructuras seguras.</td>
 </tr>
 <tr>
 <td colspan="2">Líder de Arquitectura</td>
