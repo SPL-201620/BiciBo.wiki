@@ -86,7 +86,7 @@
 <table width="100%" border="1">
 <tbody>
 <tr>
-<td width="25%" rowspan="3">imagen</td>
+<td width="25%" rowspan="3"><a href="http://s345.photobucket.com/user/SANTIDILS7/media/IMG_20160803_215410_zpsyskni4sa.jpg.html" target="_blank"><img src="http://i345.photobucket.com/albums/p390/SANTIDILS7/IMG_20160803_215410_zpsyskni4sa.jpg" border="0" alt=" photo IMG_20160803_215410_zpsyskni4sa.jpg"/></a></td>
 <td width="75%"><strong>Jose Santiago Ardila Acuña</strong></td>
 </tr>
 <tr>
