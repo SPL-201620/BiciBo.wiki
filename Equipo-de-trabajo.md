@@ -87,7 +87,7 @@
 <tbody>
 <tr>
 <td width="25%" rowspan="3">imagen</td>
-<td width="75%"><strong>Jose Santiago Ardila Acua</strong></td>
+<td width="75%"><strong>Jose Santiago Ardila Acuña</strong></td>
 </tr>
 <tr>
 <td colspan="2"><a href="https://github.com/carklo">carklo</a></td>
