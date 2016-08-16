@@ -11,3 +11,4 @@
 ## Casos de uso
 <br />
 Adjuntar imagen del diagrama
+![Diagrama casos de uso](https://cacoo.com/diagrams/2yYdEDuHCjQYKApZ-CD031.png)
