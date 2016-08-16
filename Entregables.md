@@ -1,5 +1,5 @@
 # Entregables:
-* <a target="_blank" href="https://docs.google.com/presentation/d/1j5OT107pXrIVKIdxYXRhEk5mKoiln--7OaugPFzWToM/edit#slide=id.p8">Ver presentación de productos en linea</a>
+* <a target="_blank" href="https://docs.google.com/presentation/d/1j5OT107pXrIVKIdxYXRhEk5mKoiln--7OaugPFzWToM/edit#slide=id.p8">Ver presentación de la línea de productos</a>
 * <a href="#diagrama-de-clases">Diagramas de clases</a>
 * <a href="#casos-de-uso">Casos de uso</a>
 
