@@ -7,8 +7,6 @@
 <br />
 [4. Metodología y Calendario](https://github.com/SPL-201620/BiciBo/wiki/Metodología)
 <br />
-[5. Presentación del Proyecto](https://github.com/SPL-201620/BiciBo/wiki/PresentacionProyecto)
-<br />
-[6. Entregables](https://github.com/SPL-201620/BiciBo/wiki/Entregables)
+[5. Entregables](https://github.com/SPL-201620/BiciBo/wiki/Entregables)
 <br />
 
