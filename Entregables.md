@@ -11,4 +11,4 @@
 <a id="user-content-casos-de-uso" class="anchor" href="#casos-de-uso" aria-hidden="true"></a>
 ## Casos de uso
 <br />
-<a href="http://s393.photobucket.com/user/acuestap/media/U_Andes_Fabricas/Casos%20de%20uso_zpsdmmot8li.png.html" target="_blank"><img src="http://i393.photobucket.com/albums/pp17/acuestap/U_Andes_Fabricas/Casos%20de%20uso_zpsdmmot8li.png" border="0" alt=" photo Casos de uso_zpsdmmot8li.png"/></a>
+<a href="http://s393.photobucket.com/user/acuestap/media/U_Andes_Fabricas/Use%20Case%20Diagram_zpsvqd9hwej.png.html" target="_blank"><img src="http://i393.photobucket.com/albums/pp17/acuestap/U_Andes_Fabricas/Use%20Case%20Diagram_zpsvqd9hwej.png" border="0" alt=" photo Use Case Diagram_zpsvqd9hwej.png"/></a>
