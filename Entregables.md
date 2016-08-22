@@ -6,7 +6,7 @@
 <a id="user-content-diagrama-de-clases" class="anchor" href="#diagrama-de-clases" aria-hidden="true"></a>
 ## Diagrama de clases
 <br />
-<a href="http://s345.photobucket.com/user/SANTIDILS7/media/BiciBoClassDiagram_zpsh7gb90eu.png.html" target="_blank"><img src="http://i345.photobucket.com/albums/p390/SANTIDILS7/BiciBoClassDiagram_zpsh7gb90eu.png" border="0" alt="Diagrama de Clases BiciBo"/></a>
+<a href="http://s393.photobucket.com/user/acuestap/media/U_Andes_Fabricas/BiciBoClassDiagram_zpsxc1d9tn6.png.html" target="_blank"><img src="http://i393.photobucket.com/albums/pp17/acuestap/U_Andes_Fabricas/BiciBoClassDiagram_zpsxc1d9tn6.png" border="0" alt=" photo BiciBoClassDiagram_zpsxc1d9tn6.png"/></a>
 <br />
 <a id="user-content-casos-de-uso" class="anchor" href="#casos-de-uso" aria-hidden="true"></a>
 ## Casos de uso
