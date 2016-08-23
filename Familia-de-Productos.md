@@ -18,15 +18,11 @@ Adicional se podrán configurar como opcional las siguientes funcionalidades:
 <br />
 * **Alquiler de bicicletas:** Los usuarios podrán consultar los sitios de alquileres, así como tarifas, limites de recorridos y estaciones de entregas.
 <br />
-* **Armador de paseos:** Los usuarios deben poder ingresar las horas que tienen disponibles para dar paseos en bicicleta y la aplicación le recomendará grupos según sus intereses, rutas para el tiempo disponible y cercanas al lugar donde se encuentran las personas.
+* **Armador de paseos:** Los usuarios podrán tener una extensión de desplazamientos en grupo que le permita al sistema analizar los recorridos de los usuarios y poder recomendar compañeros de viaje que acostumbran a viajar los mismos días de la semana  y a la misma hora haciendo uso de una misma ruta. Los usuarios deben poder ingresar las horas que tienen disponibles para dar paseos en bicicleta y la aplicación le recomendará grupos según sus intereses, rutas para el tiempo disponible y cercanas al lugar donde se encuentran las personas. 
 <br />
 Existirán dos modos de interés, modo grupo y modo pareja para aquellos que estén interesados en conocer personas nuevas
 <br />
-* **Zonas seguras:** Al momento de agregar o buscar una ruta, la aplicación estará en la capacidad de recomendar desvíos explicando que alguna parte del trayecto se ha considerado peligrosa.
-<br />
-Algunas zonas serán puestas por el sistema, pero también permitirá a los usuarios compartir aquellas zonas que consideran peligrosas y en que horas del día.
-<br />
-* **Taller de bicicletas:** La aplicación permitirá proveer información acerca de sitios cercanos donde se puedan realizar reparaciones de bicicletas en casos en los que ocurra algún accidente durante el trayecto.
+* **Zonas seguras:** Al momento de agregar o buscar una ruta, la aplicación estará en la capacidad de indicarle (mostrar alertas) al usuario que en esa ruta existen zonas consideradas como inseguras. Algunas zonas serán impuestas por el sistema, pero también permitirá a los usuarios compartir aquellas zonas que consideran peligrosas y en qué horas del día. Se deben definir los criterios para poder considerar una zona insegura para evitar que todo el mapa llegue a estar marcado como insegura y para ello podríamos apoyarnos en las estadísticas que ofrece por ejemplo la policía. 
 <br /><br />
 **Paquetes:**
 <br />
@@ -90,12 +86,6 @@ Algunas zonas serán puestas por el sistema, pero también permitirá a los usua
 </tr>
 <tr>
 <td>Zonas seguras</td>
-<td></td>
-<td></td>
-<td><center>X</center></td>
-</tr>
-<tr>
-<td>Taller de bicicletas</td>
 <td></td>
 <td></td>
 <td><center>X</center></td>
