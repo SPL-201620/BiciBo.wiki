@@ -21,6 +21,8 @@
 ## Diagrama de componentes
 <br />
 <a href="http://s345.photobucket.com/user/SANTIDILS7/media/Diagrama%20Componentes%20BiciBo_zpsdjfkudqj.png.html" target="_blank"><img src="http://i345.photobucket.com/albums/p390/SANTIDILS7/Diagrama%20Componentes%20BiciBo_zpsdjfkudqj.png" border="0" alt=" photo Diagrama Componentes BiciBo_zpsdjfkudqj.png"/></a>
+<br />
+<a href="https://github.com/SPL-201620/BiciBo/wiki/Contratos" target="_blank">Ver en mas detalle los contratos.</a>
 ## Diagrama de despliegue
 <br />
 <a href="http://s393.photobucket.com/user/acuestap/media/U_Andes_Fabricas/Diagrama%20Despliegue%20BiciBo_zpsv6xf33yq.png.html" target="_blank"><img src="http://i393.photobucket.com/albums/pp17/acuestap/U_Andes_Fabricas/Diagrama%20Despliegue%20BiciBo_zpsv6xf33yq.png" border="0" alt=" photo Diagrama Despliegue BiciBo_zpsv6xf33yq.png"/></a>
