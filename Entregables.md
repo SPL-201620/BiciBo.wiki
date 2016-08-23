@@ -3,6 +3,7 @@
 * <a href="#diagrama-de-clases">Diagramas de clases</a>
 * <a href="#casos-de-uso">Casos de uso</a>
 * <a href="#diagrama-de-despliegue">Diagrama de despliegue</a>
+* <a href="#diagrama-de-componentes">Diagrama de componentes</a>
 
 <a id="user-content-diagrama-de-clases" class="anchor" href="#diagrama-de-clases" aria-hidden="true"></a>
 ## Diagrama de clases
@@ -18,3 +19,7 @@
 ## Diagrama de despliegue
 <br />
 <a href="http://s393.photobucket.com/user/acuestap/media/U_Andes_Fabricas/Diagrama%20Despliegue%20BiciBo_zpsv6xf33yq.png.html" target="_blank"><img src="http://i393.photobucket.com/albums/pp17/acuestap/U_Andes_Fabricas/Diagrama%20Despliegue%20BiciBo_zpsv6xf33yq.png" border="0" alt=" photo Diagrama Despliegue BiciBo_zpsv6xf33yq.png"/></a>
+<br />
+<a id="user-content-diagrama-de-componentes" class="anchor" href="#diagrama-de-componentes" aria-hidden="true"></a>
+## Diagrama de componentes
+<br />
