@@ -15,6 +15,8 @@
 <br />
 <a href="http://s393.photobucket.com/user/acuestap/media/U_Andes_Fabricas/Use%20Case%20Diagram_zpsvqd9hwej.png.html" target="_blank"><img src="http://i393.photobucket.com/albums/pp17/acuestap/U_Andes_Fabricas/Use%20Case%20Diagram_zpsvqd9hwej.png" border="0" alt=" photo Use Case Diagram_zpsvqd9hwej.png"/></a>
 <br />
+<a href="https://github.com/SPL-201620/BiciBo/wiki/Detalle-Casos-Usos" target="_blank">Ver el detalle de los casos de uso</a>
+<br />
 <a id="user-content-diagrama-de-despliegue" class="anchor" href="#diagrama-de-despliegue" aria-hidden="true"></a>
 ## Diagrama de despliegue
 <br />
