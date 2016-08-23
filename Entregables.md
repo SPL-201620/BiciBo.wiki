@@ -2,6 +2,7 @@
 * <a target="_blank" href="https://docs.google.com/presentation/d/1j5OT107pXrIVKIdxYXRhEk5mKoiln--7OaugPFzWToM/edit#slide=id.p8">Ver presentación de la línea de productos</a>
 * <a href="#diagrama-de-clases">Diagramas de clases</a>
 * <a href="#casos-de-uso">Casos de uso</a>
+* <a href="#diagrama-de-despliegue">Diagrama de despliegue</a>
 
 <a id="user-content-diagrama-de-clases" class="anchor" href="#diagrama-de-clases" aria-hidden="true"></a>
 ## Diagrama de clases
@@ -12,3 +13,8 @@
 ## Casos de uso
 <br />
 <a href="http://s393.photobucket.com/user/acuestap/media/U_Andes_Fabricas/Use%20Case%20Diagram_zpsvqd9hwej.png.html" target="_blank"><img src="http://i393.photobucket.com/albums/pp17/acuestap/U_Andes_Fabricas/Use%20Case%20Diagram_zpsvqd9hwej.png" border="0" alt=" photo Use Case Diagram_zpsvqd9hwej.png"/></a>
+<br />
+<a id="user-content-diagrama-de-despliegue" class="anchor" href="#diagrama-de-despliegue" aria-hidden="true"></a>
+## Diagrama de despliegue
+<br />
+<a href="http://s393.photobucket.com/user/acuestap/media/U_Andes_Fabricas/Diagrama%20Despliegue%20BiciBo_zpsv6xf33yq.png.html" target="_blank"><img src="http://i393.photobucket.com/albums/pp17/acuestap/U_Andes_Fabricas/Diagrama%20Despliegue%20BiciBo_zpsv6xf33yq.png" border="0" alt=" photo Diagrama Despliegue BiciBo_zpsv6xf33yq.png"/></a>
