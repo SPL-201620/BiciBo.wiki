@@ -17,6 +17,8 @@
 <br />
 <a href="https://github.com/SPL-201620/BiciBo/wiki/Detalle-Casos-Usos" target="_blank">Ver el detalle de los casos de uso</a>
 <br />
+<a href="http://s393.photobucket.com/user/acuestap/media/U_Andes_Fabricas/Casos%20de%20uso_Kernel_zpsbmb6tjlf.png.html" target="_blank"><img src="http://i393.photobucket.com/albums/pp17/acuestap/U_Andes_Fabricas/Casos%20de%20uso_Kernel_zpsbmb6tjlf.png" border="0" alt=" photo Casos de uso_Kernel_zpsbmb6tjlf.png"/></a>
+<br />
 <a id="user-content-diagrama-de-componentes" class="anchor" href="#diagrama-de-componentes" aria-hidden="true"></a>
 ## Diagrama de componentes
 <br />
