@@ -18,7 +18,7 @@
 <br />
 <a href="https://github.com/SPL-201620/BiciBo/wiki/Detalle-Casos-Usos" target="_blank">Ver el detalle de los casos de uso</a>
 <br />
-<a href="http://s393.photobucket.com/user/acuestap/media/U_Andes_Fabricas/Casos%20de%20uso_Kernel_zpsbmb6tjlf.png.html" target="_blank"><img src="http://i393.photobucket.com/albums/pp17/acuestap/U_Andes_Fabricas/Casos%20de%20uso_Kernel_zpsbmb6tjlf.png" border="0" alt=" photo Casos de uso_Kernel_zpsbmb6tjlf.png"/></a>
+<a href="http://s393.photobucket.com/user/acuestap/media/U_Andes_Fabricas/Casos%20de%20Uso%20Kernel%20y%20Opcional_zpseec0ax7l.png.html" target="_blank"><img src="http://i393.photobucket.com/albums/pp17/acuestap/U_Andes_Fabricas/Casos%20de%20Uso%20Kernel%20y%20Opcional_zpseec0ax7l.png" border="0" alt=" photo Casos de Uso Kernel y Opcional_zpseec0ax7l.png"/></a>
 <br />
 <a id="user-content-matriz-de-subsistemas" class="anchor" href="#matriz-de-subsistemas" aria-hidden="true"></a>
 ## Matriz de Subsistemas.
