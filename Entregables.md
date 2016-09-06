@@ -9,7 +9,7 @@
 <a id="user-content-diagrama-de-clases" class="anchor" href="#diagrama-de-clases" aria-hidden="true"></a>
 ## Diagrama de clases
 <br />
-<a href="http://s393.photobucket.com/user/acuestap/media/U_Andes_Fabricas/BiciBoClassDiagram_zpsxc1d9tn6.png.html" target="_blank"><img src="http://i393.photobucket.com/albums/pp17/acuestap/U_Andes_Fabricas/BiciBoClassDiagram_zpsxc1d9tn6.png" border="0" alt=" photo BiciBoClassDiagram_zpsxc1d9tn6.png"/></a>
+<a href="http://s393.photobucket.com/user/acuestap/media/U_Andes_Fabricas/BiciBoClassDiagram2_zpsykscccel.png.html" target="_blank"><img src="http://i393.photobucket.com/albums/pp17/acuestap/U_Andes_Fabricas/BiciBoClassDiagram2_zpsykscccel.png" border="0" alt=" photo BiciBoClassDiagram2_zpsykscccel.png"/></a>
 <br />
 <a id="user-content-casos-de-uso" class="anchor" href="#casos-de-uso" aria-hidden="true"></a>
 ## Casos de uso
