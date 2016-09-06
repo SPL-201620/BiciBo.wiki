@@ -23,7 +23,7 @@
 <a id="user-content-matriz-de-subsistemas" class="anchor" href="#matriz-de-subsistemas" aria-hidden="true"></a>
 ## Matriz de Subsistemas.
 <br />
-<a href="http://s393.photobucket.com/user/acuestap/media/U_Andes_Fabricas/Matriz%20de%20subsitemas%20BiciBo_zpsixfg6meg.png.html" target="_blank"><img src="http://i393.photobucket.com/albums/pp17/acuestap/U_Andes_Fabricas/Matriz%20de%20subsitemas%20BiciBo_zpsixfg6meg.png" border="0" alt=" photo Matriz de subsitemas BiciBo_zpsixfg6meg.png"/></a>
+<a href="http://s393.photobucket.com/user/acuestap/media/U_Andes_Fabricas/Matriz%20Subsistemas%20BiciBo_zpsc8u1g5jp.png.html" target="_blank"><img src="http://i393.photobucket.com/albums/pp17/acuestap/U_Andes_Fabricas/Matriz%20Subsistemas%20BiciBo_zpsc8u1g5jp.png" border="0" alt=" photo Matriz Subsistemas BiciBo_zpsc8u1g5jp.png"/></a>
 <a id="user-content-diagrama-de-componentes" class="anchor" href="#diagrama-de-componentes" aria-hidden="true"></a>
 ## Diagrama de componentes
 <br />
