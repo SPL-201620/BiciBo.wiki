@@ -2,6 +2,7 @@
 * <a target="_blank" href="https://docs.google.com/presentation/d/1j5OT107pXrIVKIdxYXRhEk5mKoiln--7OaugPFzWToM/edit#slide=id.p8">Ver presentación de la línea de productos</a>
 * <a href="#diagrama-de-clases">Diagramas de clases</a>
 * <a href="#casos-de-uso">Casos de uso</a>
+* <a href="#matriz-de-subsistemas">Matriz de subsistemas</a>
 * <a href="#diagrama-de-componentes">Diagrama de componentes</a>
 * <a href="#diagrama-de-despliegue">Diagrama de despliegue</a>
 
@@ -19,6 +20,10 @@
 <br />
 <a href="http://s393.photobucket.com/user/acuestap/media/U_Andes_Fabricas/Casos%20de%20uso_Kernel_zpsbmb6tjlf.png.html" target="_blank"><img src="http://i393.photobucket.com/albums/pp17/acuestap/U_Andes_Fabricas/Casos%20de%20uso_Kernel_zpsbmb6tjlf.png" border="0" alt=" photo Casos de uso_Kernel_zpsbmb6tjlf.png"/></a>
 <br />
+<a id="user-content-matriz-de-subsistemas" class="anchor" href="#matriz-de-subsistemas" aria-hidden="true"></a>
+## Matriz de Subsistemas.
+<br />
+<a href="http://s393.photobucket.com/user/acuestap/media/U_Andes_Fabricas/Matriz%20de%20subsitemas%20BiciBo_zpsixfg6meg.png.html" target="_blank"><img src="http://i393.photobucket.com/albums/pp17/acuestap/U_Andes_Fabricas/Matriz%20de%20subsitemas%20BiciBo_zpsixfg6meg.png" border="0" alt=" photo Matriz de subsitemas BiciBo_zpsixfg6meg.png"/></a>
 <a id="user-content-diagrama-de-componentes" class="anchor" href="#diagrama-de-componentes" aria-hidden="true"></a>
 ## Diagrama de componentes
 <br />
