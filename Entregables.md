@@ -28,7 +28,7 @@
 <a id="user-content-diagrama-de-componentes" class="anchor" href="#diagrama-de-componentes" aria-hidden="true"></a>
 ## Diagrama de componentes
 <br />
-<a href="http://s345.photobucket.com/user/SANTIDILS7/media/Diagrama%20Componentes%20BiciBo_zpsdjfkudqj.png.html" target="_blank"><img src="http://i345.photobucket.com/albums/p390/SANTIDILS7/Diagrama%20Componentes%20BiciBo_zpsdjfkudqj.png" border="0" alt=" photo Diagrama Componentes BiciBo_zpsdjfkudqj.png"/></a>
+<a href="http://s345.photobucket.com/user/SANTIDILS7/media/export_zpsfkuoocis.png.html" target="_blank"><img src="http://i345.photobucket.com/albums/p390/SANTIDILS7/export_zpsfkuoocis.png" border="0" alt=" photo export_zpsfkuoocis.png"/></a>
 <br />
 <a href="https://github.com/SPL-201620/BiciBo/wiki/Contratos" target="_blank">Ver en mas detalle los contratos.</a>
 ## Diagrama de despliegue
